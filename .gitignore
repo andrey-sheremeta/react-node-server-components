@@ -1,0 +1,93 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# livescores-mobi
+/apps/livescores-mobi/public/ls-web-assets/
+/apps/livescores-mobi/public-source/js/*
+!/apps/livescores-mobi/public-source/js/ua-parser.min.js
+!/apps/livescores-mobi/public-source/js/preact.min.js
+!/apps/livescores-mobi/public-source/js/babel-polyfills.min.js
+
+# compiled output
+dist
+tmp
+/out-tsc
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.nx/cache
+.nx/workspace-data
+.eslintcache
+
+# Next.js
+.next
+
+# logs
+/.lighthouseci/
+
+# dependencies
+.pnp
+.pnp.js
+.cache
+
+# testing
+coverage
+
+# next.js
+out
+
+# production
+build
+
+# misc
+.env.*
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.now
+.vscode
+
+storybook-static
+livescore-react
+
+temp_svgs
+
+app_err.log
+app_log.log
+
+tsconfig.tsbuildinfo
+tsconfig.build.tsbuildinfo
