@@ -6,9 +6,10 @@ export function renderSSR(req: Request, res: Response) {
     const { pipe } = ReactDOMServer.renderToPipeableStream(
             <App />,
         {
-            onShellReady() {
+            onAllReady() {
                 res.statusCode = 200;
                 res.setHeader("content-type", "text/html");
+                res.setHeader('Cache-Control', 'max-age=3156000');
                 pipe(res);
             },
         }

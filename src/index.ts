@@ -4,7 +4,7 @@ const port = 5200;
 import { renderSSR } from './render.tsx';
 
 app.use((req, res, next) => {
-  console.log(JSON.stringify(req.headers));
+  // console.log(JSON.stringify(req.headers));
   console.log('---------- request URL ', req.url);
   const time = new Date();
   console.log(

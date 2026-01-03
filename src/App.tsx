@@ -1,3 +1,5 @@
+import { ArtistPage } from './Albums/Artist.tsx';
+
 export default function App() {
   return (
     <html>
@@ -8,6 +10,7 @@ export default function App() {
       </head>
       <body>
         <h1>Hello from SSR world!</h1>
+        <ArtistPage />
       </body>
     </html>
   );
